@@ -1,0 +1,13 @@
+study,variant,role,pm25_MAE,pm25_RMSE,pm25_24h_MAE,pm25_smog_MAE,nMAE_all,n_test,epochs,best_epoch,seconds,params,delta_vs_baseline
+regularisation,recipe v2 (current),baseline,15.7281,22.8907,12.2972,23.1371,0.3155,5692,15,9,477,69828,0.0
+regularisation,recipe v1,variant,16.2504,24.0019,12.8938,25.2359,0.3232,5692,7,2,253,69828,0.5223
+multitask,4 pollutants jointly (multi-task),baseline,15.7281,22.8907,12.2972,23.1371,0.3155,5692,15,9,419,69828,0.0
+multitask,PM2.5 only (single-task),variant,15.4317,22.5897,11.7305,22.0616,,5692,8,2,210,69633,-0.2964
+features,All inputs,baseline,15.7281,22.8907,12.2972,23.1371,0.3155,5692,15,9,399,69828,0.0
+features,- calendar features,variant,15.1763,22.125,11.7834,22.1487,0.3155,5692,14,8,326,67908,-0.5518
+features,- past weather,variant,15.3906,22.7473,11.9613,22.749,0.3029,5692,20,18,454,67012,-0.3375
+features,- co-pollutants (CAMS),variant,16.0932,23.0893,12.2904,23.4408,0.3434,5692,15,9,354,68036,0.3651
+features,- PM2.5 history,variant,16.4126,23.878,13.1196,24.2367,0.3169,5692,17,11,433,69572,0.6845
+features,- future weather forecast,variant,17.4817,25.7435,13.5115,26.3969,0.3576,5692,10,4,214,69124,1.7536
+fires,Without fire features (to 2025-12-31),baseline,15.2642,21.7918,12.057,18.1697,0.2953,4468,20,15,359,69828,0.0
+fires,With fire features (to 2025-12-31),variant,16.0746,22.9457,13.0425,19.7662,0.3187,4468,18,12,5774,71108,0.8104

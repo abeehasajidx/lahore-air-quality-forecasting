@@ -1,0 +1,65 @@
+key,Model,Pollutant,Nominal,Coverage,Coverage (smog season),Mean width (µg/m³)
+ridge,Ridge regression,PM2.5,0.8,0.7243,0.7916,49.9145
+ridge,Ridge regression,PM10,0.8,0.7396,0.855,83.8469
+ridge,Ridge regression,O₃,0.8,0.8656,0.7908,106.5126
+ridge,Ridge regression,NO₂,0.8,0.7331,0.8121,37.6838
+ridge,Ridge regression,PM2.5,0.95,0.9183,0.9863,117.631
+ridge,Ridge regression,PM10,0.95,0.9315,0.984,195.3506
+ridge,Ridge regression,O₃,0.95,0.9814,0.9591,194.7267
+ridge,Ridge regression,NO₂,0.95,0.9243,0.9522,67.4503
+gbm,Gradient boosting,PM2.5,0.8,0.7438,0.7683,38.5061
+gbm,Gradient boosting,PM10,0.8,0.7055,0.7892,66.0814
+gbm,Gradient boosting,O₃,0.8,0.8715,0.8154,94.81
+gbm,Gradient boosting,NO₂,0.8,0.7901,0.8238,29.9797
+gbm,Gradient boosting,PM2.5,0.95,0.9106,0.9271,60.3833
+gbm,Gradient boosting,PM10,0.95,0.8825,0.9266,103.6686
+gbm,Gradient boosting,O₃,0.95,0.9747,0.9601,177.2012
+gbm,Gradient boosting,NO₂,0.95,0.9411,0.958,47.6306
+lstm,LSTM,PM2.5,0.8,0.7474,0.7656,45.0187
+lstm,LSTM,PM10,0.8,0.7253,0.8176,75.8008
+lstm,LSTM,O₃,0.8,0.8623,0.7924,108.7087
+lstm,LSTM,NO₂,0.8,0.7553,0.825,33.736
+lstm,LSTM,PM2.5,0.95,0.915,0.918,73.1028
+lstm,LSTM,PM10,0.95,0.8932,0.9409,114.4956
+lstm,LSTM,O₃,0.95,0.9676,0.9418,201.9423
+lstm,LSTM,NO₂,0.95,0.9293,0.9614,54.1767
+gru,GRU,PM2.5,0.8,0.75,0.7438,42.6898
+gru,GRU,PM10,0.8,0.7232,0.8043,69.7398
+gru,GRU,O₃,0.8,0.8492,0.7667,98.4471
+gru,GRU,NO₂,0.8,0.7661,0.8223,32.5791
+gru,GRU,PM2.5,0.95,0.9152,0.9141,67.4729
+gru,GRU,PM10,0.95,0.891,0.9364,107.3497
+gru,GRU,O₃,0.95,0.9625,0.9321,185.8592
+gru,GRU,NO₂,0.95,0.9396,0.9596,51.997
+cnn_lstm,CNN-LSTM,PM2.5,0.8,0.7154,0.7529,42.3359
+cnn_lstm,CNN-LSTM,PM10,0.8,0.7213,0.8003,74.1413
+cnn_lstm,CNN-LSTM,O₃,0.8,0.8575,0.7801,106.9629
+cnn_lstm,CNN-LSTM,NO₂,0.8,0.7404,0.8195,33.3495
+cnn_lstm,CNN-LSTM,PM2.5,0.95,0.9011,0.9284,67.6743
+cnn_lstm,CNN-LSTM,PM10,0.95,0.8906,0.9474,116.0927
+cnn_lstm,CNN-LSTM,O₃,0.95,0.9629,0.934,200.1443
+cnn_lstm,CNN-LSTM,NO₂,0.95,0.9273,0.9581,53.558
+transformer,Transformer,PM2.5,0.8,0.706,0.7649,40.8069
+transformer,Transformer,PM10,0.8,0.7203,0.818,66.8868
+transformer,Transformer,O₃,0.8,0.8577,0.78,100.7943
+transformer,Transformer,NO₂,0.8,0.7566,0.8242,32.9559
+transformer,Transformer,PM2.5,0.95,0.891,0.9332,65.6797
+transformer,Transformer,PM10,0.95,0.8829,0.9437,106.516
+transformer,Transformer,O₃,0.95,0.9655,0.9311,187.5574
+transformer,Transformer,NO₂,0.95,0.9358,0.9578,51.8065
+seq2seq_attn,Seq2Seq + Attention,PM2.5,0.8,0.7329,0.704,41.6691
+seq2seq_attn,Seq2Seq + Attention,PM10,0.8,0.7054,0.7612,70.6138
+seq2seq_attn,Seq2Seq + Attention,O₃,0.8,0.8455,0.7662,100.2256
+seq2seq_attn,Seq2Seq + Attention,NO₂,0.8,0.7956,0.8163,33.4025
+seq2seq_attn,Seq2Seq + Attention,PM2.5,0.95,0.9082,0.8868,65.964
+seq2seq_attn,Seq2Seq + Attention,PM10,0.95,0.8752,0.9044,106.0656
+seq2seq_attn,Seq2Seq + Attention,O₃,0.95,0.9662,0.9409,193.7143
+seq2seq_attn,Seq2Seq + Attention,NO₂,0.95,0.9557,0.9673,53.085
+ensemble,Ensemble (top-3),PM2.5,0.8,0.7178,0.7391,37.6373
+ensemble,Ensemble (top-3),PM10,0.8,0.7129,0.8051,64.636
+ensemble,Ensemble (top-3),O₃,0.8,0.8601,0.7879,95.1627
+ensemble,Ensemble (top-3),NO₂,0.8,0.7775,0.8257,29.2656
+ensemble,Ensemble (top-3),PM2.5,0.95,0.9064,0.9222,59.815
+ensemble,Ensemble (top-3),PM10,0.95,0.8807,0.9344,100.0962
+ensemble,Ensemble (top-3),O₃,0.95,0.9692,0.9424,178.6913
+ensemble,Ensemble (top-3),NO₂,0.95,0.9417,0.9618,46.5061

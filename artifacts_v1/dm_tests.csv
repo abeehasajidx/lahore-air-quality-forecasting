@@ -1,0 +1,10 @@
+Model A,Model B,DM,p_value,Verdict
+Ensemble (top-3),Persistence (24h mean),-4.63327,0.0,A better
+Ensemble (top-3),Seasonal naive (yesterday),-4.63327,0.0,A better
+Ensemble (top-3),Ridge regression,-5.51289,0.0,A better
+Ensemble (top-3),Gradient boosting,2.74208,0.00612,B better
+Ensemble (top-3),LSTM,-3.9031,0.0001,A better
+Ensemble (top-3),GRU,-0.46997,0.63839,no significant difference
+Ensemble (top-3),CNN-LSTM,-4.15182,3e-05,A better
+Ensemble (top-3),Transformer,-4.50263,1e-05,A better
+Ensemble (top-3),Seq2Seq + Attention,-5.61674,0.0,A better

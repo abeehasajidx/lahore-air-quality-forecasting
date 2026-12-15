@@ -1,0 +1,961 @@
+Model,key,pollutant,hours_ahead,MAE
+Persistence (24h mean),persistence,pm25,1,19.366
+Persistence (24h mean),persistence,pm25,2,19.89
+Persistence (24h mean),persistence,pm25,3,20.364
+Persistence (24h mean),persistence,pm25,4,20.792
+Persistence (24h mean),persistence,pm25,5,21.174
+Persistence (24h mean),persistence,pm25,6,21.512
+Persistence (24h mean),persistence,pm25,7,21.823
+Persistence (24h mean),persistence,pm25,8,22.106
+Persistence (24h mean),persistence,pm25,9,22.366
+Persistence (24h mean),persistence,pm25,10,22.603
+Persistence (24h mean),persistence,pm25,11,22.829
+Persistence (24h mean),persistence,pm25,12,23.038
+Persistence (24h mean),persistence,pm25,13,23.238
+Persistence (24h mean),persistence,pm25,14,23.438
+Persistence (24h mean),persistence,pm25,15,23.634
+Persistence (24h mean),persistence,pm25,16,23.831
+Persistence (24h mean),persistence,pm25,17,24.026
+Persistence (24h mean),persistence,pm25,18,24.221
+Persistence (24h mean),persistence,pm25,19,24.413
+Persistence (24h mean),persistence,pm25,20,24.61
+Persistence (24h mean),persistence,pm25,21,24.811
+Persistence (24h mean),persistence,pm25,22,25.017
+Persistence (24h mean),persistence,pm25,23,25.223
+Persistence (24h mean),persistence,pm25,24,25.432
+Persistence (24h mean),persistence,pm10,1,32.046
+Persistence (24h mean),persistence,pm10,2,33.261
+Persistence (24h mean),persistence,pm10,3,34.372
+Persistence (24h mean),persistence,pm10,4,35.362
+Persistence (24h mean),persistence,pm10,5,36.244
+Persistence (24h mean),persistence,pm10,6,37.047
+Persistence (24h mean),persistence,pm10,7,37.81
+Persistence (24h mean),persistence,pm10,8,38.524
+Persistence (24h mean),persistence,pm10,9,39.198
+Persistence (24h mean),persistence,pm10,10,39.843
+Persistence (24h mean),persistence,pm10,11,40.449
+Persistence (24h mean),persistence,pm10,12,41.004
+Persistence (24h mean),persistence,pm10,13,41.512
+Persistence (24h mean),persistence,pm10,14,41.988
+Persistence (24h mean),persistence,pm10,15,42.452
+Persistence (24h mean),persistence,pm10,16,42.923
+Persistence (24h mean),persistence,pm10,17,43.399
+Persistence (24h mean),persistence,pm10,18,43.872
+Persistence (24h mean),persistence,pm10,19,44.325
+Persistence (24h mean),persistence,pm10,20,44.768
+Persistence (24h mean),persistence,pm10,21,45.223
+Persistence (24h mean),persistence,pm10,22,45.666
+Persistence (24h mean),persistence,pm10,23,46.098
+Persistence (24h mean),persistence,pm10,24,46.52
+Persistence (24h mean),persistence,ozone,1,55.457
+Persistence (24h mean),persistence,ozone,2,55.522
+Persistence (24h mean),persistence,ozone,3,55.565
+Persistence (24h mean),persistence,ozone,4,55.584
+Persistence (24h mean),persistence,ozone,5,55.592
+Persistence (24h mean),persistence,ozone,6,55.6
+Persistence (24h mean),persistence,ozone,7,55.611
+Persistence (24h mean),persistence,ozone,8,55.626
+Persistence (24h mean),persistence,ozone,9,55.637
+Persistence (24h mean),persistence,ozone,10,55.647
+Persistence (24h mean),persistence,ozone,11,55.66
+Persistence (24h mean),persistence,ozone,12,55.674
+Persistence (24h mean),persistence,ozone,13,55.687
+Persistence (24h mean),persistence,ozone,14,55.697
+Persistence (24h mean),persistence,ozone,15,55.708
+Persistence (24h mean),persistence,ozone,16,55.718
+Persistence (24h mean),persistence,ozone,17,55.731
+Persistence (24h mean),persistence,ozone,18,55.752
+Persistence (24h mean),persistence,ozone,19,55.779
+Persistence (24h mean),persistence,ozone,20,55.807
+Persistence (24h mean),persistence,ozone,21,55.837
+Persistence (24h mean),persistence,ozone,22,55.872
+Persistence (24h mean),persistence,ozone,23,55.91
+Persistence (24h mean),persistence,ozone,24,55.948
+Persistence (24h mean),persistence,nitrogen_dioxide,1,21.135
+Persistence (24h mean),persistence,nitrogen_dioxide,2,21.424
+Persistence (24h mean),persistence,nitrogen_dioxide,3,21.695
+Persistence (24h mean),persistence,nitrogen_dioxide,4,21.949
+Persistence (24h mean),persistence,nitrogen_dioxide,5,22.175
+Persistence (24h mean),persistence,nitrogen_dioxide,6,22.374
+Persistence (24h mean),persistence,nitrogen_dioxide,7,22.55
+Persistence (24h mean),persistence,nitrogen_dioxide,8,22.703
+Persistence (24h mean),persistence,nitrogen_dioxide,9,22.837
+Persistence (24h mean),persistence,nitrogen_dioxide,10,22.954
+Persistence (24h mean),persistence,nitrogen_dioxide,11,23.052
+Persistence (24h mean),persistence,nitrogen_dioxide,12,23.132
+Persistence (24h mean),persistence,nitrogen_dioxide,13,23.193
+Persistence (24h mean),persistence,nitrogen_dioxide,14,23.242
+Persistence (24h mean),persistence,nitrogen_dioxide,15,23.282
+Persistence (24h mean),persistence,nitrogen_dioxide,16,23.318
+Persistence (24h mean),persistence,nitrogen_dioxide,17,23.36
+Persistence (24h mean),persistence,nitrogen_dioxide,18,23.406
+Persistence (24h mean),persistence,nitrogen_dioxide,19,23.459
+Persistence (24h mean),persistence,nitrogen_dioxide,20,23.523
+Persistence (24h mean),persistence,nitrogen_dioxide,21,23.594
+Persistence (24h mean),persistence,nitrogen_dioxide,22,23.675
+Persistence (24h mean),persistence,nitrogen_dioxide,23,23.763
+Persistence (24h mean),persistence,nitrogen_dioxide,24,23.849
+Seasonal naive (yesterday),seasonal_naive,pm25,1,20.968
+Seasonal naive (yesterday),seasonal_naive,pm25,2,20.974
+Seasonal naive (yesterday),seasonal_naive,pm25,3,20.982
+Seasonal naive (yesterday),seasonal_naive,pm25,4,20.989
+Seasonal naive (yesterday),seasonal_naive,pm25,5,20.998
+Seasonal naive (yesterday),seasonal_naive,pm25,6,21.007
+Seasonal naive (yesterday),seasonal_naive,pm25,7,21.018
+Seasonal naive (yesterday),seasonal_naive,pm25,8,21.029
+Seasonal naive (yesterday),seasonal_naive,pm25,9,21.04
+Seasonal naive (yesterday),seasonal_naive,pm25,10,21.053
+Seasonal naive (yesterday),seasonal_naive,pm25,11,21.067
+Seasonal naive (yesterday),seasonal_naive,pm25,12,21.082
+Seasonal naive (yesterday),seasonal_naive,pm25,13,21.097
+Seasonal naive (yesterday),seasonal_naive,pm25,14,21.111
+Seasonal naive (yesterday),seasonal_naive,pm25,15,21.123
+Seasonal naive (yesterday),seasonal_naive,pm25,16,21.134
+Seasonal naive (yesterday),seasonal_naive,pm25,17,21.144
+Seasonal naive (yesterday),seasonal_naive,pm25,18,21.148
+Seasonal naive (yesterday),seasonal_naive,pm25,19,21.151
+Seasonal naive (yesterday),seasonal_naive,pm25,20,21.155
+Seasonal naive (yesterday),seasonal_naive,pm25,21,21.158
+Seasonal naive (yesterday),seasonal_naive,pm25,22,21.162
+Seasonal naive (yesterday),seasonal_naive,pm25,23,21.166
+Seasonal naive (yesterday),seasonal_naive,pm25,24,21.168
+Seasonal naive (yesterday),seasonal_naive,pm10,1,42.59
+Seasonal naive (yesterday),seasonal_naive,pm10,2,42.593
+Seasonal naive (yesterday),seasonal_naive,pm10,3,42.596
+Seasonal naive (yesterday),seasonal_naive,pm10,4,42.598
+Seasonal naive (yesterday),seasonal_naive,pm10,5,42.601
+Seasonal naive (yesterday),seasonal_naive,pm10,6,42.605
+Seasonal naive (yesterday),seasonal_naive,pm10,7,42.611
+Seasonal naive (yesterday),seasonal_naive,pm10,8,42.618
+Seasonal naive (yesterday),seasonal_naive,pm10,9,42.624
+Seasonal naive (yesterday),seasonal_naive,pm10,10,42.632
+Seasonal naive (yesterday),seasonal_naive,pm10,11,42.642
+Seasonal naive (yesterday),seasonal_naive,pm10,12,42.653
+Seasonal naive (yesterday),seasonal_naive,pm10,13,42.663
+Seasonal naive (yesterday),seasonal_naive,pm10,14,42.67
+Seasonal naive (yesterday),seasonal_naive,pm10,15,42.677
+Seasonal naive (yesterday),seasonal_naive,pm10,16,42.684
+Seasonal naive (yesterday),seasonal_naive,pm10,17,42.69
+Seasonal naive (yesterday),seasonal_naive,pm10,18,42.69
+Seasonal naive (yesterday),seasonal_naive,pm10,19,42.689
+Seasonal naive (yesterday),seasonal_naive,pm10,20,42.688
+Seasonal naive (yesterday),seasonal_naive,pm10,21,42.687
+Seasonal naive (yesterday),seasonal_naive,pm10,22,42.69
+Seasonal naive (yesterday),seasonal_naive,pm10,23,42.693
+Seasonal naive (yesterday),seasonal_naive,pm10,24,42.695
+Seasonal naive (yesterday),seasonal_naive,ozone,1,21.621
+Seasonal naive (yesterday),seasonal_naive,ozone,2,21.617
+Seasonal naive (yesterday),seasonal_naive,ozone,3,21.614
+Seasonal naive (yesterday),seasonal_naive,ozone,4,21.611
+Seasonal naive (yesterday),seasonal_naive,ozone,5,21.608
+Seasonal naive (yesterday),seasonal_naive,ozone,6,21.609
+Seasonal naive (yesterday),seasonal_naive,ozone,7,21.608
+Seasonal naive (yesterday),seasonal_naive,ozone,8,21.607
+Seasonal naive (yesterday),seasonal_naive,ozone,9,21.608
+Seasonal naive (yesterday),seasonal_naive,ozone,10,21.613
+Seasonal naive (yesterday),seasonal_naive,ozone,11,21.622
+Seasonal naive (yesterday),seasonal_naive,ozone,12,21.635
+Seasonal naive (yesterday),seasonal_naive,ozone,13,21.649
+Seasonal naive (yesterday),seasonal_naive,ozone,14,21.664
+Seasonal naive (yesterday),seasonal_naive,ozone,15,21.677
+Seasonal naive (yesterday),seasonal_naive,ozone,16,21.687
+Seasonal naive (yesterday),seasonal_naive,ozone,17,21.693
+Seasonal naive (yesterday),seasonal_naive,ozone,18,21.693
+Seasonal naive (yesterday),seasonal_naive,ozone,19,21.693
+Seasonal naive (yesterday),seasonal_naive,ozone,20,21.692
+Seasonal naive (yesterday),seasonal_naive,ozone,21,21.69
+Seasonal naive (yesterday),seasonal_naive,ozone,22,21.69
+Seasonal naive (yesterday),seasonal_naive,ozone,23,21.688
+Seasonal naive (yesterday),seasonal_naive,ozone,24,21.685
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,1,14.307
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,2,14.305
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,3,14.303
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,4,14.301
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,5,14.299
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,6,14.297
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,7,14.295
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,8,14.295
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,9,14.297
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,10,14.301
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,11,14.306
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,12,14.313
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,13,14.319
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,14,14.326
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,15,14.334
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,16,14.34
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,17,14.345
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,18,14.349
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,19,14.351
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,20,14.354
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,21,14.355
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,22,14.356
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,23,14.357
+Seasonal naive (yesterday),seasonal_naive,nitrogen_dioxide,24,14.357
+Ridge regression,ridge,pm25,1,12.226
+Ridge regression,ridge,pm25,2,13.462
+Ridge regression,ridge,pm25,3,14.573
+Ridge regression,ridge,pm25,4,15.486
+Ridge regression,ridge,pm25,5,16.199
+Ridge regression,ridge,pm25,6,16.74
+Ridge regression,ridge,pm25,7,17.149
+Ridge regression,ridge,pm25,8,17.468
+Ridge regression,ridge,pm25,9,17.719
+Ridge regression,ridge,pm25,10,17.913
+Ridge regression,ridge,pm25,11,18.073
+Ridge regression,ridge,pm25,12,18.217
+Ridge regression,ridge,pm25,13,18.358
+Ridge regression,ridge,pm25,14,18.481
+Ridge regression,ridge,pm25,15,18.583
+Ridge regression,ridge,pm25,16,18.671
+Ridge regression,ridge,pm25,17,18.75
+Ridge regression,ridge,pm25,18,18.816
+Ridge regression,ridge,pm25,19,18.871
+Ridge regression,ridge,pm25,20,18.917
+Ridge regression,ridge,pm25,21,18.964
+Ridge regression,ridge,pm25,22,19.021
+Ridge regression,ridge,pm25,23,19.112
+Ridge regression,ridge,pm25,24,19.278
+Ridge regression,ridge,pm10,1,21.632
+Ridge regression,ridge,pm10,2,24.325
+Ridge regression,ridge,pm10,3,26.765
+Ridge regression,ridge,pm10,4,28.822
+Ridge regression,ridge,pm10,5,30.42
+Ridge regression,ridge,pm10,6,31.608
+Ridge regression,ridge,pm10,7,32.505
+Ridge regression,ridge,pm10,8,33.206
+Ridge regression,ridge,pm10,9,33.762
+Ridge regression,ridge,pm10,10,34.199
+Ridge regression,ridge,pm10,11,34.576
+Ridge regression,ridge,pm10,12,34.899
+Ridge regression,ridge,pm10,13,35.175
+Ridge regression,ridge,pm10,14,35.408
+Ridge regression,ridge,pm10,15,35.619
+Ridge regression,ridge,pm10,16,35.813
+Ridge regression,ridge,pm10,17,36.003
+Ridge regression,ridge,pm10,18,36.177
+Ridge regression,ridge,pm10,19,36.313
+Ridge regression,ridge,pm10,20,36.428
+Ridge regression,ridge,pm10,21,36.522
+Ridge regression,ridge,pm10,22,36.657
+Ridge regression,ridge,pm10,23,36.867
+Ridge regression,ridge,pm10,24,37.17
+Ridge regression,ridge,ozone,1,13.029
+Ridge regression,ridge,ozone,2,15.207
+Ridge regression,ridge,ozone,3,16.585
+Ridge regression,ridge,ozone,4,17.308
+Ridge regression,ridge,ozone,5,17.68
+Ridge regression,ridge,ozone,6,17.883
+Ridge regression,ridge,ozone,7,17.997
+Ridge regression,ridge,ozone,8,18.07
+Ridge regression,ridge,ozone,9,18.116
+Ridge regression,ridge,ozone,10,18.14
+Ridge regression,ridge,ozone,11,18.153
+Ridge regression,ridge,ozone,12,18.16
+Ridge regression,ridge,ozone,13,18.172
+Ridge regression,ridge,ozone,14,18.175
+Ridge regression,ridge,ozone,15,18.187
+Ridge regression,ridge,ozone,16,18.211
+Ridge regression,ridge,ozone,17,18.235
+Ridge regression,ridge,ozone,18,18.267
+Ridge regression,ridge,ozone,19,18.283
+Ridge regression,ridge,ozone,20,18.29
+Ridge regression,ridge,ozone,21,18.298
+Ridge regression,ridge,ozone,22,18.308
+Ridge regression,ridge,ozone,23,18.349
+Ridge regression,ridge,ozone,24,18.538
+Ridge regression,ridge,nitrogen_dioxide,1,8.515
+Ridge regression,ridge,nitrogen_dioxide,2,9.43
+Ridge regression,ridge,nitrogen_dioxide,3,10.091
+Ridge regression,ridge,nitrogen_dioxide,4,10.503
+Ridge regression,ridge,nitrogen_dioxide,5,10.741
+Ridge regression,ridge,nitrogen_dioxide,6,10.897
+Ridge regression,ridge,nitrogen_dioxide,7,10.997
+Ridge regression,ridge,nitrogen_dioxide,8,11.057
+Ridge regression,ridge,nitrogen_dioxide,9,11.094
+Ridge regression,ridge,nitrogen_dioxide,10,11.122
+Ridge regression,ridge,nitrogen_dioxide,11,11.147
+Ridge regression,ridge,nitrogen_dioxide,12,11.17
+Ridge regression,ridge,nitrogen_dioxide,13,11.196
+Ridge regression,ridge,nitrogen_dioxide,14,11.22
+Ridge regression,ridge,nitrogen_dioxide,15,11.237
+Ridge regression,ridge,nitrogen_dioxide,16,11.249
+Ridge regression,ridge,nitrogen_dioxide,17,11.263
+Ridge regression,ridge,nitrogen_dioxide,18,11.275
+Ridge regression,ridge,nitrogen_dioxide,19,11.281
+Ridge regression,ridge,nitrogen_dioxide,20,11.288
+Ridge regression,ridge,nitrogen_dioxide,21,11.303
+Ridge regression,ridge,nitrogen_dioxide,22,11.333
+Ridge regression,ridge,nitrogen_dioxide,23,11.395
+Ridge regression,ridge,nitrogen_dioxide,24,11.536
+Gradient boosting,gbm,pm25,1,3.936
+Gradient boosting,gbm,pm25,2,7.123
+Gradient boosting,gbm,pm25,3,9.336
+Gradient boosting,gbm,pm25,4,10.918
+Gradient boosting,gbm,pm25,5,12.03
+Gradient boosting,gbm,pm25,6,12.977
+Gradient boosting,gbm,pm25,7,13.501
+Gradient boosting,gbm,pm25,8,14.156
+Gradient boosting,gbm,pm25,9,14.404
+Gradient boosting,gbm,pm25,10,14.614
+Gradient boosting,gbm,pm25,11,14.56
+Gradient boosting,gbm,pm25,12,14.689
+Gradient boosting,gbm,pm25,13,14.968
+Gradient boosting,gbm,pm25,14,15.298
+Gradient boosting,gbm,pm25,15,15.539
+Gradient boosting,gbm,pm25,16,15.572
+Gradient boosting,gbm,pm25,17,15.495
+Gradient boosting,gbm,pm25,18,15.364
+Gradient boosting,gbm,pm25,19,15.486
+Gradient boosting,gbm,pm25,20,15.695
+Gradient boosting,gbm,pm25,21,15.798
+Gradient boosting,gbm,pm25,22,15.911
+Gradient boosting,gbm,pm25,23,15.959
+Gradient boosting,gbm,pm25,24,15.953
+Gradient boosting,gbm,pm10,1,7.688
+Gradient boosting,gbm,pm10,2,13.991
+Gradient boosting,gbm,pm10,3,18.661
+Gradient boosting,gbm,pm10,4,22.098
+Gradient boosting,gbm,pm10,5,24.627
+Gradient boosting,gbm,pm10,6,27.549
+Gradient boosting,gbm,pm10,7,29.022
+Gradient boosting,gbm,pm10,8,30.703
+Gradient boosting,gbm,pm10,9,30.837
+Gradient boosting,gbm,pm10,10,31.389
+Gradient boosting,gbm,pm10,11,31.362
+Gradient boosting,gbm,pm10,12,31.814
+Gradient boosting,gbm,pm10,13,32.08
+Gradient boosting,gbm,pm10,14,32.791
+Gradient boosting,gbm,pm10,15,33.79
+Gradient boosting,gbm,pm10,16,33.531
+Gradient boosting,gbm,pm10,17,33.475
+Gradient boosting,gbm,pm10,18,33.618
+Gradient boosting,gbm,pm10,19,33.667
+Gradient boosting,gbm,pm10,20,34.119
+Gradient boosting,gbm,pm10,21,34.835
+Gradient boosting,gbm,pm10,22,34.613
+Gradient boosting,gbm,pm10,23,34.604
+Gradient boosting,gbm,pm10,24,34.921
+Gradient boosting,gbm,ozone,1,4.926
+Gradient boosting,gbm,ozone,2,9.318
+Gradient boosting,gbm,ozone,3,12.621
+Gradient boosting,gbm,ozone,4,14.159
+Gradient boosting,gbm,ozone,5,14.867
+Gradient boosting,gbm,ozone,6,15.332
+Gradient boosting,gbm,ozone,7,15.721
+Gradient boosting,gbm,ozone,8,16.081
+Gradient boosting,gbm,ozone,9,16.24
+Gradient boosting,gbm,ozone,10,16.232
+Gradient boosting,gbm,ozone,11,16.132
+Gradient boosting,gbm,ozone,12,15.643
+Gradient boosting,gbm,ozone,13,16.989
+Gradient boosting,gbm,ozone,14,17.089
+Gradient boosting,gbm,ozone,15,16.407
+Gradient boosting,gbm,ozone,16,17.488
+Gradient boosting,gbm,ozone,17,17.196
+Gradient boosting,gbm,ozone,18,15.928
+Gradient boosting,gbm,ozone,19,16.912
+Gradient boosting,gbm,ozone,20,16.888
+Gradient boosting,gbm,ozone,21,15.923
+Gradient boosting,gbm,ozone,22,17.041
+Gradient boosting,gbm,ozone,23,16.887
+Gradient boosting,gbm,ozone,24,15.674
+Gradient boosting,gbm,nitrogen_dioxide,1,2.561
+Gradient boosting,gbm,nitrogen_dioxide,2,5.022
+Gradient boosting,gbm,nitrogen_dioxide,3,7.026
+Gradient boosting,gbm,nitrogen_dioxide,4,8.233
+Gradient boosting,gbm,nitrogen_dioxide,5,8.833
+Gradient boosting,gbm,nitrogen_dioxide,6,9.361
+Gradient boosting,gbm,nitrogen_dioxide,7,9.582
+Gradient boosting,gbm,nitrogen_dioxide,8,9.594
+Gradient boosting,gbm,nitrogen_dioxide,9,9.701
+Gradient boosting,gbm,nitrogen_dioxide,10,9.708
+Gradient boosting,gbm,nitrogen_dioxide,11,9.652
+Gradient boosting,gbm,nitrogen_dioxide,12,9.511
+Gradient boosting,gbm,nitrogen_dioxide,13,10.016
+Gradient boosting,gbm,nitrogen_dioxide,14,10.028
+Gradient boosting,gbm,nitrogen_dioxide,15,9.774
+Gradient boosting,gbm,nitrogen_dioxide,16,10.217
+Gradient boosting,gbm,nitrogen_dioxide,17,10.093
+Gradient boosting,gbm,nitrogen_dioxide,18,9.565
+Gradient boosting,gbm,nitrogen_dioxide,19,10.092
+Gradient boosting,gbm,nitrogen_dioxide,20,10.002
+Gradient boosting,gbm,nitrogen_dioxide,21,9.536
+Gradient boosting,gbm,nitrogen_dioxide,22,10.153
+Gradient boosting,gbm,nitrogen_dioxide,23,10.072
+Gradient boosting,gbm,nitrogen_dioxide,24,9.631
+LSTM,lstm,pm25,1,12.848
+LSTM,lstm,pm25,2,13.288
+LSTM,lstm,pm25,3,13.804
+LSTM,lstm,pm25,4,14.159
+LSTM,lstm,pm25,5,14.443
+LSTM,lstm,pm25,6,14.764
+LSTM,lstm,pm25,7,15.214
+LSTM,lstm,pm25,8,15.323
+LSTM,lstm,pm25,9,15.685
+LSTM,lstm,pm25,10,15.849
+LSTM,lstm,pm25,11,16.142
+LSTM,lstm,pm25,12,16.268
+LSTM,lstm,pm25,13,16.328
+LSTM,lstm,pm25,14,16.654
+LSTM,lstm,pm25,15,16.663
+LSTM,lstm,pm25,16,16.691
+LSTM,lstm,pm25,17,16.749
+LSTM,lstm,pm25,18,16.88
+LSTM,lstm,pm25,19,16.845
+LSTM,lstm,pm25,20,17.038
+LSTM,lstm,pm25,21,17.055
+LSTM,lstm,pm25,22,17.066
+LSTM,lstm,pm25,23,17.242
+LSTM,lstm,pm25,24,17.489
+LSTM,lstm,pm10,1,27.41
+LSTM,lstm,pm10,2,27.975
+LSTM,lstm,pm10,3,28.751
+LSTM,lstm,pm10,4,29.413
+LSTM,lstm,pm10,5,29.772
+LSTM,lstm,pm10,6,30.175
+LSTM,lstm,pm10,7,30.938
+LSTM,lstm,pm10,8,31.3
+LSTM,lstm,pm10,9,31.631
+LSTM,lstm,pm10,10,32.114
+LSTM,lstm,pm10,11,32.414
+LSTM,lstm,pm10,12,32.859
+LSTM,lstm,pm10,13,33.212
+LSTM,lstm,pm10,14,33.711
+LSTM,lstm,pm10,15,33.686
+LSTM,lstm,pm10,16,33.915
+LSTM,lstm,pm10,17,34.18
+LSTM,lstm,pm10,18,34.459
+LSTM,lstm,pm10,19,34.807
+LSTM,lstm,pm10,20,35.237
+LSTM,lstm,pm10,21,35.522
+LSTM,lstm,pm10,22,35.851
+LSTM,lstm,pm10,23,36.391
+LSTM,lstm,pm10,24,36.704
+LSTM,lstm,ozone,1,18.025
+LSTM,lstm,ozone,2,17.917
+LSTM,lstm,ozone,3,18.082
+LSTM,lstm,ozone,4,18.253
+LSTM,lstm,ozone,5,18.185
+LSTM,lstm,ozone,6,18.286
+LSTM,lstm,ozone,7,18.696
+LSTM,lstm,ozone,8,18.669
+LSTM,lstm,ozone,9,18.586
+LSTM,lstm,ozone,10,18.769
+LSTM,lstm,ozone,11,18.53
+LSTM,lstm,ozone,12,18.447
+LSTM,lstm,ozone,13,18.683
+LSTM,lstm,ozone,14,18.636
+LSTM,lstm,ozone,15,18.498
+LSTM,lstm,ozone,16,18.64
+LSTM,lstm,ozone,17,18.469
+LSTM,lstm,ozone,18,18.602
+LSTM,lstm,ozone,19,18.407
+LSTM,lstm,ozone,20,18.244
+LSTM,lstm,ozone,21,18.201
+LSTM,lstm,ozone,22,18.244
+LSTM,lstm,ozone,23,18.489
+LSTM,lstm,ozone,24,19.276
+LSTM,lstm,nitrogen_dioxide,1,10.396
+LSTM,lstm,nitrogen_dioxide,2,10.431
+LSTM,lstm,nitrogen_dioxide,3,10.586
+LSTM,lstm,nitrogen_dioxide,4,10.596
+LSTM,lstm,nitrogen_dioxide,5,10.544
+LSTM,lstm,nitrogen_dioxide,6,10.533
+LSTM,lstm,nitrogen_dioxide,7,10.537
+LSTM,lstm,nitrogen_dioxide,8,10.638
+LSTM,lstm,nitrogen_dioxide,9,10.767
+LSTM,lstm,nitrogen_dioxide,10,10.755
+LSTM,lstm,nitrogen_dioxide,11,10.79
+LSTM,lstm,nitrogen_dioxide,12,10.708
+LSTM,lstm,nitrogen_dioxide,13,10.688
+LSTM,lstm,nitrogen_dioxide,14,10.827
+LSTM,lstm,nitrogen_dioxide,15,10.788
+LSTM,lstm,nitrogen_dioxide,16,10.727
+LSTM,lstm,nitrogen_dioxide,17,10.739
+LSTM,lstm,nitrogen_dioxide,18,10.729
+LSTM,lstm,nitrogen_dioxide,19,10.695
+LSTM,lstm,nitrogen_dioxide,20,10.856
+LSTM,lstm,nitrogen_dioxide,21,10.814
+LSTM,lstm,nitrogen_dioxide,22,11.051
+LSTM,lstm,nitrogen_dioxide,23,11.283
+LSTM,lstm,nitrogen_dioxide,24,11.669
+GRU,gru,pm25,1,11.207
+GRU,gru,pm25,2,12.09
+GRU,gru,pm25,3,12.904
+GRU,gru,pm25,4,13.62
+GRU,gru,pm25,5,14.096
+GRU,gru,pm25,6,14.491
+GRU,gru,pm25,7,14.722
+GRU,gru,pm25,8,14.942
+GRU,gru,pm25,9,15.207
+GRU,gru,pm25,10,15.342
+GRU,gru,pm25,11,15.508
+GRU,gru,pm25,12,15.619
+GRU,gru,pm25,13,15.821
+GRU,gru,pm25,14,15.942
+GRU,gru,pm25,15,16.016
+GRU,gru,pm25,16,16.104
+GRU,gru,pm25,17,16.136
+GRU,gru,pm25,18,16.191
+GRU,gru,pm25,19,16.264
+GRU,gru,pm25,20,16.417
+GRU,gru,pm25,21,16.558
+GRU,gru,pm25,22,16.625
+GRU,gru,pm25,23,16.793
+GRU,gru,pm25,24,16.985
+GRU,gru,pm10,1,19.666
+GRU,gru,pm10,2,21.661
+GRU,gru,pm10,3,23.763
+GRU,gru,pm10,4,25.581
+GRU,gru,pm10,5,26.812
+GRU,gru,pm10,6,27.771
+GRU,gru,pm10,7,28.599
+GRU,gru,pm10,8,29.178
+GRU,gru,pm10,9,29.682
+GRU,gru,pm10,10,30.216
+GRU,gru,pm10,11,30.608
+GRU,gru,pm10,12,31.175
+GRU,gru,pm10,13,31.588
+GRU,gru,pm10,14,31.988
+GRU,gru,pm10,15,32.462
+GRU,gru,pm10,16,32.677
+GRU,gru,pm10,17,33.039
+GRU,gru,pm10,18,33.343
+GRU,gru,pm10,19,33.645
+GRU,gru,pm10,20,33.958
+GRU,gru,pm10,21,34.208
+GRU,gru,pm10,22,34.378
+GRU,gru,pm10,23,34.626
+GRU,gru,pm10,24,35.109
+GRU,gru,ozone,1,16.365
+GRU,gru,ozone,2,16.742
+GRU,gru,ozone,3,17.149
+GRU,gru,ozone,4,17.417
+GRU,gru,ozone,5,17.579
+GRU,gru,ozone,6,18.002
+GRU,gru,ozone,7,18.025
+GRU,gru,ozone,8,17.931
+GRU,gru,ozone,9,17.7
+GRU,gru,ozone,10,17.72
+GRU,gru,ozone,11,17.556
+GRU,gru,ozone,12,17.372
+GRU,gru,ozone,13,17.514
+GRU,gru,ozone,14,17.595
+GRU,gru,ozone,15,17.608
+GRU,gru,ozone,16,17.655
+GRU,gru,ozone,17,17.532
+GRU,gru,ozone,18,17.336
+GRU,gru,ozone,19,17.277
+GRU,gru,ozone,20,17.367
+GRU,gru,ozone,21,17.614
+GRU,gru,ozone,22,17.82
+GRU,gru,ozone,23,18.095
+GRU,gru,ozone,24,18.626
+GRU,gru,nitrogen_dioxide,1,8.242
+GRU,gru,nitrogen_dioxide,2,8.84
+GRU,gru,nitrogen_dioxide,3,9.349
+GRU,gru,nitrogen_dioxide,4,9.696
+GRU,gru,nitrogen_dioxide,5,9.807
+GRU,gru,nitrogen_dioxide,6,9.999
+GRU,gru,nitrogen_dioxide,7,10.13
+GRU,gru,nitrogen_dioxide,8,10.275
+GRU,gru,nitrogen_dioxide,9,10.247
+GRU,gru,nitrogen_dioxide,10,10.159
+GRU,gru,nitrogen_dioxide,11,10.154
+GRU,gru,nitrogen_dioxide,12,10.203
+GRU,gru,nitrogen_dioxide,13,10.257
+GRU,gru,nitrogen_dioxide,14,10.316
+GRU,gru,nitrogen_dioxide,15,10.244
+GRU,gru,nitrogen_dioxide,16,10.195
+GRU,gru,nitrogen_dioxide,17,10.224
+GRU,gru,nitrogen_dioxide,18,10.31
+GRU,gru,nitrogen_dioxide,19,10.388
+GRU,gru,nitrogen_dioxide,20,10.447
+GRU,gru,nitrogen_dioxide,21,10.364
+GRU,gru,nitrogen_dioxide,22,10.383
+GRU,gru,nitrogen_dioxide,23,10.458
+GRU,gru,nitrogen_dioxide,24,10.703
+CNN-LSTM,cnn_lstm,pm25,1,12.769
+CNN-LSTM,cnn_lstm,pm25,2,13.197
+CNN-LSTM,cnn_lstm,pm25,3,13.737
+CNN-LSTM,cnn_lstm,pm25,4,14.405
+CNN-LSTM,cnn_lstm,pm25,5,14.897
+CNN-LSTM,cnn_lstm,pm25,6,15.334
+CNN-LSTM,cnn_lstm,pm25,7,15.623
+CNN-LSTM,cnn_lstm,pm25,8,15.841
+CNN-LSTM,cnn_lstm,pm25,9,16.032
+CNN-LSTM,cnn_lstm,pm25,10,16.241
+CNN-LSTM,cnn_lstm,pm25,11,16.452
+CNN-LSTM,cnn_lstm,pm25,12,16.558
+CNN-LSTM,cnn_lstm,pm25,13,16.702
+CNN-LSTM,cnn_lstm,pm25,14,16.83
+CNN-LSTM,cnn_lstm,pm25,15,16.97
+CNN-LSTM,cnn_lstm,pm25,16,17.074
+CNN-LSTM,cnn_lstm,pm25,17,17.158
+CNN-LSTM,cnn_lstm,pm25,18,17.264
+CNN-LSTM,cnn_lstm,pm25,19,17.404
+CNN-LSTM,cnn_lstm,pm25,20,17.422
+CNN-LSTM,cnn_lstm,pm25,21,17.37
+CNN-LSTM,cnn_lstm,pm25,22,17.399
+CNN-LSTM,cnn_lstm,pm25,23,17.304
+CNN-LSTM,cnn_lstm,pm25,24,17.414
+CNN-LSTM,cnn_lstm,pm10,1,24.525
+CNN-LSTM,cnn_lstm,pm10,2,25.756
+CNN-LSTM,cnn_lstm,pm10,3,26.928
+CNN-LSTM,cnn_lstm,pm10,4,28.059
+CNN-LSTM,cnn_lstm,pm10,5,29.169
+CNN-LSTM,cnn_lstm,pm10,6,30.063
+CNN-LSTM,cnn_lstm,pm10,7,30.719
+CNN-LSTM,cnn_lstm,pm10,8,31.39
+CNN-LSTM,cnn_lstm,pm10,9,31.852
+CNN-LSTM,cnn_lstm,pm10,10,32.287
+CNN-LSTM,cnn_lstm,pm10,11,32.684
+CNN-LSTM,cnn_lstm,pm10,12,32.934
+CNN-LSTM,cnn_lstm,pm10,13,33.287
+CNN-LSTM,cnn_lstm,pm10,14,33.525
+CNN-LSTM,cnn_lstm,pm10,15,33.735
+CNN-LSTM,cnn_lstm,pm10,16,33.841
+CNN-LSTM,cnn_lstm,pm10,17,34.093
+CNN-LSTM,cnn_lstm,pm10,18,34.294
+CNN-LSTM,cnn_lstm,pm10,19,34.566
+CNN-LSTM,cnn_lstm,pm10,20,34.634
+CNN-LSTM,cnn_lstm,pm10,21,34.963
+CNN-LSTM,cnn_lstm,pm10,22,34.974
+CNN-LSTM,cnn_lstm,pm10,23,35.196
+CNN-LSTM,cnn_lstm,pm10,24,35.374
+CNN-LSTM,cnn_lstm,ozone,1,18.019
+CNN-LSTM,cnn_lstm,ozone,2,18.29
+CNN-LSTM,cnn_lstm,ozone,3,18.373
+CNN-LSTM,cnn_lstm,ozone,4,18.518
+CNN-LSTM,cnn_lstm,ozone,5,18.494
+CNN-LSTM,cnn_lstm,ozone,6,18.583
+CNN-LSTM,cnn_lstm,ozone,7,18.44
+CNN-LSTM,cnn_lstm,ozone,8,18.293
+CNN-LSTM,cnn_lstm,ozone,9,18.456
+CNN-LSTM,cnn_lstm,ozone,10,18.591
+CNN-LSTM,cnn_lstm,ozone,11,18.656
+CNN-LSTM,cnn_lstm,ozone,12,18.774
+CNN-LSTM,cnn_lstm,ozone,13,18.829
+CNN-LSTM,cnn_lstm,ozone,14,18.933
+CNN-LSTM,cnn_lstm,ozone,15,18.824
+CNN-LSTM,cnn_lstm,ozone,16,18.903
+CNN-LSTM,cnn_lstm,ozone,17,18.906
+CNN-LSTM,cnn_lstm,ozone,18,18.882
+CNN-LSTM,cnn_lstm,ozone,19,18.934
+CNN-LSTM,cnn_lstm,ozone,20,18.888
+CNN-LSTM,cnn_lstm,ozone,21,18.89
+CNN-LSTM,cnn_lstm,ozone,22,19.041
+CNN-LSTM,cnn_lstm,ozone,23,19.167
+CNN-LSTM,cnn_lstm,ozone,24,19.451
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,1,9.483
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,2,9.701
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,3,9.96
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,4,10.163
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,5,10.449
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,6,10.693
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,7,10.772
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,8,10.84
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,9,10.965
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,10,11.013
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,11,11.018
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,12,11.082
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,13,11.182
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,14,11.237
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,15,11.183
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,16,11.167
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,17,11.213
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,18,11.191
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,19,11.104
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,20,11.086
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,21,11.201
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,22,11.294
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,23,11.244
+CNN-LSTM,cnn_lstm,nitrogen_dioxide,24,11.457
+Transformer,transformer,pm25,1,10.87
+Transformer,transformer,pm25,2,11.882
+Transformer,transformer,pm25,3,12.924
+Transformer,transformer,pm25,4,13.766
+Transformer,transformer,pm25,5,14.411
+Transformer,transformer,pm25,6,14.887
+Transformer,transformer,pm25,7,15.288
+Transformer,transformer,pm25,8,15.697
+Transformer,transformer,pm25,9,15.911
+Transformer,transformer,pm25,10,16.151
+Transformer,transformer,pm25,11,16.269
+Transformer,transformer,pm25,12,16.444
+Transformer,transformer,pm25,13,16.541
+Transformer,transformer,pm25,14,16.64
+Transformer,transformer,pm25,15,16.831
+Transformer,transformer,pm25,16,16.859
+Transformer,transformer,pm25,17,17.122
+Transformer,transformer,pm25,18,17.203
+Transformer,transformer,pm25,19,17.141
+Transformer,transformer,pm25,20,17.139
+Transformer,transformer,pm25,21,17.109
+Transformer,transformer,pm25,22,17.252
+Transformer,transformer,pm25,23,17.349
+Transformer,transformer,pm25,24,17.609
+Transformer,transformer,pm10,1,19.035
+Transformer,transformer,pm10,2,21.002
+Transformer,transformer,pm10,3,22.899
+Transformer,transformer,pm10,4,24.609
+Transformer,transformer,pm10,5,26.076
+Transformer,transformer,pm10,6,27.103
+Transformer,transformer,pm10,7,27.935
+Transformer,transformer,pm10,8,28.736
+Transformer,transformer,pm10,9,29.457
+Transformer,transformer,pm10,10,30.011
+Transformer,transformer,pm10,11,30.564
+Transformer,transformer,pm10,12,30.826
+Transformer,transformer,pm10,13,30.986
+Transformer,transformer,pm10,14,31.093
+Transformer,transformer,pm10,15,31.258
+Transformer,transformer,pm10,16,31.647
+Transformer,transformer,pm10,17,32.019
+Transformer,transformer,pm10,18,32.385
+Transformer,transformer,pm10,19,32.805
+Transformer,transformer,pm10,20,32.976
+Transformer,transformer,pm10,21,33.35
+Transformer,transformer,pm10,22,33.672
+Transformer,transformer,pm10,23,34.038
+Transformer,transformer,pm10,24,34.405
+Transformer,transformer,ozone,1,14.736
+Transformer,transformer,ozone,2,15.533
+Transformer,transformer,ozone,3,16.294
+Transformer,transformer,ozone,4,16.849
+Transformer,transformer,ozone,5,17.273
+Transformer,transformer,ozone,6,17.703
+Transformer,transformer,ozone,7,17.918
+Transformer,transformer,ozone,8,17.857
+Transformer,transformer,ozone,9,18.04
+Transformer,transformer,ozone,10,18.112
+Transformer,transformer,ozone,11,18.328
+Transformer,transformer,ozone,12,18.565
+Transformer,transformer,ozone,13,18.565
+Transformer,transformer,ozone,14,18.513
+Transformer,transformer,ozone,15,18.57
+Transformer,transformer,ozone,16,18.356
+Transformer,transformer,ozone,17,18.454
+Transformer,transformer,ozone,18,18.338
+Transformer,transformer,ozone,19,18.166
+Transformer,transformer,ozone,20,17.983
+Transformer,transformer,ozone,21,17.926
+Transformer,transformer,ozone,22,17.972
+Transformer,transformer,ozone,23,17.961
+Transformer,transformer,ozone,24,18.173
+Transformer,transformer,nitrogen_dioxide,1,7.89
+Transformer,transformer,nitrogen_dioxide,2,8.53
+Transformer,transformer,nitrogen_dioxide,3,9.216
+Transformer,transformer,nitrogen_dioxide,4,9.706
+Transformer,transformer,nitrogen_dioxide,5,10.012
+Transformer,transformer,nitrogen_dioxide,6,10.115
+Transformer,transformer,nitrogen_dioxide,7,10.169
+Transformer,transformer,nitrogen_dioxide,8,10.227
+Transformer,transformer,nitrogen_dioxide,9,10.536
+Transformer,transformer,nitrogen_dioxide,10,10.573
+Transformer,transformer,nitrogen_dioxide,11,10.703
+Transformer,transformer,nitrogen_dioxide,12,10.763
+Transformer,transformer,nitrogen_dioxide,13,10.75
+Transformer,transformer,nitrogen_dioxide,14,10.789
+Transformer,transformer,nitrogen_dioxide,15,10.856
+Transformer,transformer,nitrogen_dioxide,16,10.786
+Transformer,transformer,nitrogen_dioxide,17,10.669
+Transformer,transformer,nitrogen_dioxide,18,10.768
+Transformer,transformer,nitrogen_dioxide,19,10.723
+Transformer,transformer,nitrogen_dioxide,20,10.621
+Transformer,transformer,nitrogen_dioxide,21,10.455
+Transformer,transformer,nitrogen_dioxide,22,10.353
+Transformer,transformer,nitrogen_dioxide,23,10.321
+Transformer,transformer,nitrogen_dioxide,24,10.586
+Seq2Seq + Attention,seq2seq_attn,pm25,1,11.813
+Seq2Seq + Attention,seq2seq_attn,pm25,2,12.634
+Seq2Seq + Attention,seq2seq_attn,pm25,3,13.349
+Seq2Seq + Attention,seq2seq_attn,pm25,4,13.958
+Seq2Seq + Attention,seq2seq_attn,pm25,5,14.468
+Seq2Seq + Attention,seq2seq_attn,pm25,6,14.89
+Seq2Seq + Attention,seq2seq_attn,pm25,7,15.241
+Seq2Seq + Attention,seq2seq_attn,pm25,8,15.543
+Seq2Seq + Attention,seq2seq_attn,pm25,9,15.798
+Seq2Seq + Attention,seq2seq_attn,pm25,10,16.019
+Seq2Seq + Attention,seq2seq_attn,pm25,11,16.227
+Seq2Seq + Attention,seq2seq_attn,pm25,12,16.422
+Seq2Seq + Attention,seq2seq_attn,pm25,13,16.605
+Seq2Seq + Attention,seq2seq_attn,pm25,14,16.767
+Seq2Seq + Attention,seq2seq_attn,pm25,15,16.909
+Seq2Seq + Attention,seq2seq_attn,pm25,16,17.023
+Seq2Seq + Attention,seq2seq_attn,pm25,17,17.123
+Seq2Seq + Attention,seq2seq_attn,pm25,18,17.227
+Seq2Seq + Attention,seq2seq_attn,pm25,19,17.332
+Seq2Seq + Attention,seq2seq_attn,pm25,20,17.428
+Seq2Seq + Attention,seq2seq_attn,pm25,21,17.518
+Seq2Seq + Attention,seq2seq_attn,pm25,22,17.604
+Seq2Seq + Attention,seq2seq_attn,pm25,23,17.698
+Seq2Seq + Attention,seq2seq_attn,pm25,24,17.798
+Seq2Seq + Attention,seq2seq_attn,pm10,1,21.955
+Seq2Seq + Attention,seq2seq_attn,pm10,2,23.716
+Seq2Seq + Attention,seq2seq_attn,pm10,3,25.455
+Seq2Seq + Attention,seq2seq_attn,pm10,4,26.952
+Seq2Seq + Attention,seq2seq_attn,pm10,5,28.196
+Seq2Seq + Attention,seq2seq_attn,pm10,6,29.19
+Seq2Seq + Attention,seq2seq_attn,pm10,7,29.99
+Seq2Seq + Attention,seq2seq_attn,pm10,8,30.621
+Seq2Seq + Attention,seq2seq_attn,pm10,9,31.137
+Seq2Seq + Attention,seq2seq_attn,pm10,10,31.563
+Seq2Seq + Attention,seq2seq_attn,pm10,11,31.932
+Seq2Seq + Attention,seq2seq_attn,pm10,12,32.258
+Seq2Seq + Attention,seq2seq_attn,pm10,13,32.566
+Seq2Seq + Attention,seq2seq_attn,pm10,14,32.865
+Seq2Seq + Attention,seq2seq_attn,pm10,15,33.162
+Seq2Seq + Attention,seq2seq_attn,pm10,16,33.442
+Seq2Seq + Attention,seq2seq_attn,pm10,17,33.713
+Seq2Seq + Attention,seq2seq_attn,pm10,18,33.983
+Seq2Seq + Attention,seq2seq_attn,pm10,19,34.235
+Seq2Seq + Attention,seq2seq_attn,pm10,20,34.501
+Seq2Seq + Attention,seq2seq_attn,pm10,21,34.769
+Seq2Seq + Attention,seq2seq_attn,pm10,22,35.033
+Seq2Seq + Attention,seq2seq_attn,pm10,23,35.296
+Seq2Seq + Attention,seq2seq_attn,pm10,24,35.577
+Seq2Seq + Attention,seq2seq_attn,ozone,1,15.664
+Seq2Seq + Attention,seq2seq_attn,ozone,2,16.241
+Seq2Seq + Attention,seq2seq_attn,ozone,3,16.763
+Seq2Seq + Attention,seq2seq_attn,ozone,4,16.983
+Seq2Seq + Attention,seq2seq_attn,ozone,5,17.074
+Seq2Seq + Attention,seq2seq_attn,ozone,6,17.117
+Seq2Seq + Attention,seq2seq_attn,ozone,7,17.16
+Seq2Seq + Attention,seq2seq_attn,ozone,8,17.201
+Seq2Seq + Attention,seq2seq_attn,ozone,9,17.24
+Seq2Seq + Attention,seq2seq_attn,ozone,10,17.276
+Seq2Seq + Attention,seq2seq_attn,ozone,11,17.321
+Seq2Seq + Attention,seq2seq_attn,ozone,12,17.368
+Seq2Seq + Attention,seq2seq_attn,ozone,13,17.415
+Seq2Seq + Attention,seq2seq_attn,ozone,14,17.458
+Seq2Seq + Attention,seq2seq_attn,ozone,15,17.494
+Seq2Seq + Attention,seq2seq_attn,ozone,16,17.522
+Seq2Seq + Attention,seq2seq_attn,ozone,17,17.55
+Seq2Seq + Attention,seq2seq_attn,ozone,18,17.583
+Seq2Seq + Attention,seq2seq_attn,ozone,19,17.628
+Seq2Seq + Attention,seq2seq_attn,ozone,20,17.67
+Seq2Seq + Attention,seq2seq_attn,ozone,21,17.714
+Seq2Seq + Attention,seq2seq_attn,ozone,22,17.751
+Seq2Seq + Attention,seq2seq_attn,ozone,23,17.778
+Seq2Seq + Attention,seq2seq_attn,ozone,24,17.799
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,1,8.787
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,2,9.162
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,3,9.492
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,4,9.686
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,5,9.835
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,6,9.954
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,7,10.038
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,8,10.092
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,9,10.126
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,10,10.135
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,11,10.128
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,12,10.116
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,13,10.106
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,14,10.096
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,15,10.09
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,16,10.082
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,17,10.076
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,18,10.079
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,19,10.093
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,20,10.115
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,21,10.144
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,22,10.18
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,23,10.226
+Seq2Seq + Attention,seq2seq_attn,nitrogen_dioxide,24,10.27
+Ensemble (top-3),ensemble,pm25,1,8.008
+Ensemble (top-3),ensemble,pm25,2,9.645
+Ensemble (top-3),ensemble,pm25,3,11.105
+Ensemble (top-3),ensemble,pm25,4,12.19
+Ensemble (top-3),ensemble,pm25,5,12.959
+Ensemble (top-3),ensemble,pm25,6,13.557
+Ensemble (top-3),ensemble,pm25,7,14.055
+Ensemble (top-3),ensemble,pm25,8,14.481
+Ensemble (top-3),ensemble,pm25,9,14.746
+Ensemble (top-3),ensemble,pm25,10,14.958
+Ensemble (top-3),ensemble,pm25,11,15.095
+Ensemble (top-3),ensemble,pm25,12,15.198
+Ensemble (top-3),ensemble,pm25,13,15.42
+Ensemble (top-3),ensemble,pm25,14,15.612
+Ensemble (top-3),ensemble,pm25,15,15.796
+Ensemble (top-3),ensemble,pm25,16,15.861
+Ensemble (top-3),ensemble,pm25,17,15.933
+Ensemble (top-3),ensemble,pm25,18,15.904
+Ensemble (top-3),ensemble,pm25,19,16.009
+Ensemble (top-3),ensemble,pm25,20,16.092
+Ensemble (top-3),ensemble,pm25,21,16.099
+Ensemble (top-3),ensemble,pm25,22,16.255
+Ensemble (top-3),ensemble,pm25,23,16.348
+Ensemble (top-3),ensemble,pm25,24,16.493
+Ensemble (top-3),ensemble,pm10,1,14.519
+Ensemble (top-3),ensemble,pm10,2,17.903
+Ensemble (top-3),ensemble,pm10,3,20.853
+Ensemble (top-3),ensemble,pm10,4,23.215
+Ensemble (top-3),ensemble,pm10,5,25.091
+Ensemble (top-3),ensemble,pm10,6,26.654
+Ensemble (top-3),ensemble,pm10,7,27.815
+Ensemble (top-3),ensemble,pm10,8,28.83
+Ensemble (top-3),ensemble,pm10,9,29.39
+Ensemble (top-3),ensemble,pm10,10,29.835
+Ensemble (top-3),ensemble,pm10,11,30.13
+Ensemble (top-3),ensemble,pm10,12,30.343
+Ensemble (top-3),ensemble,pm10,13,30.666
+Ensemble (top-3),ensemble,pm10,14,31.018
+Ensemble (top-3),ensemble,pm10,15,31.429
+Ensemble (top-3),ensemble,pm10,16,31.619
+Ensemble (top-3),ensemble,pm10,17,31.815
+Ensemble (top-3),ensemble,pm10,18,32.031
+Ensemble (top-3),ensemble,pm10,19,32.352
+Ensemble (top-3),ensemble,pm10,20,32.676
+Ensemble (top-3),ensemble,pm10,21,33.121
+Ensemble (top-3),ensemble,pm10,22,33.293
+Ensemble (top-3),ensemble,pm10,23,33.518
+Ensemble (top-3),ensemble,pm10,24,33.716
+Ensemble (top-3),ensemble,ozone,1,10.483
+Ensemble (top-3),ensemble,ozone,2,12.475
+Ensemble (top-3),ensemble,ozone,3,14.114
+Ensemble (top-3),ensemble,ozone,4,14.994
+Ensemble (top-3),ensemble,ozone,5,15.553
+Ensemble (top-3),ensemble,ozone,6,15.751
+Ensemble (top-3),ensemble,ozone,7,16.139
+Ensemble (top-3),ensemble,ozone,8,16.151
+Ensemble (top-3),ensemble,ozone,9,16.43
+Ensemble (top-3),ensemble,ozone,10,16.337
+Ensemble (top-3),ensemble,ozone,11,16.49
+Ensemble (top-3),ensemble,ozone,12,16.261
+Ensemble (top-3),ensemble,ozone,13,16.781
+Ensemble (top-3),ensemble,ozone,14,16.832
+Ensemble (top-3),ensemble,ozone,15,16.573
+Ensemble (top-3),ensemble,ozone,16,16.908
+Ensemble (top-3),ensemble,ozone,17,16.784
+Ensemble (top-3),ensemble,ozone,18,16.282
+Ensemble (top-3),ensemble,ozone,19,16.583
+Ensemble (top-3),ensemble,ozone,20,16.52
+Ensemble (top-3),ensemble,ozone,21,16.108
+Ensemble (top-3),ensemble,ozone,22,16.634
+Ensemble (top-3),ensemble,ozone,23,16.567
+Ensemble (top-3),ensemble,ozone,24,16.192
+Ensemble (top-3),ensemble,nitrogen_dioxide,1,5.511
+Ensemble (top-3),ensemble,nitrogen_dioxide,2,6.638
+Ensemble (top-3),ensemble,nitrogen_dioxide,3,7.686
+Ensemble (top-3),ensemble,nitrogen_dioxide,4,8.369
+Ensemble (top-3),ensemble,nitrogen_dioxide,5,8.828
+Ensemble (top-3),ensemble,nitrogen_dioxide,6,9.041
+Ensemble (top-3),ensemble,nitrogen_dioxide,7,9.269
+Ensemble (top-3),ensemble,nitrogen_dioxide,8,9.297
+Ensemble (top-3),ensemble,nitrogen_dioxide,9,9.521
+Ensemble (top-3),ensemble,nitrogen_dioxide,10,9.477
+Ensemble (top-3),ensemble,nitrogen_dioxide,11,9.566
+Ensemble (top-3),ensemble,nitrogen_dioxide,12,9.476
+Ensemble (top-3),ensemble,nitrogen_dioxide,13,9.673
+Ensemble (top-3),ensemble,nitrogen_dioxide,14,9.691
+Ensemble (top-3),ensemble,nitrogen_dioxide,15,9.58
+Ensemble (top-3),ensemble,nitrogen_dioxide,16,9.743
+Ensemble (top-3),ensemble,nitrogen_dioxide,17,9.614
+Ensemble (top-3),ensemble,nitrogen_dioxide,18,9.443
+Ensemble (top-3),ensemble,nitrogen_dioxide,19,9.669
+Ensemble (top-3),ensemble,nitrogen_dioxide,20,9.645
+Ensemble (top-3),ensemble,nitrogen_dioxide,21,9.443
+Ensemble (top-3),ensemble,nitrogen_dioxide,22,9.643
+Ensemble (top-3),ensemble,nitrogen_dioxide,23,9.571
+Ensemble (top-3),ensemble,nitrogen_dioxide,24,9.456

@@ -1,0 +1,17 @@
+key,Model,Nominal,Coverage,Coverage (smog season),Mean width (µg/m³)
+ridge,Ridge regression,0.8,0.724,0.7931,49.9245
+ridge,Ridge regression,0.95,0.9236,0.9919,131.3407
+gbm,Gradient boosting,0.8,0.7358,0.7653,38.0194
+gbm,Gradient boosting,0.95,0.9074,0.9199,60.2228
+lstm,LSTM,0.8,0.7195,0.7113,41.9487
+lstm,LSTM,0.95,0.884,0.8907,64.0994
+gru,GRU,0.8,0.724,0.7314,40.2356
+gru,GRU,0.95,0.8994,0.9146,64.6341
+cnn_lstm,CNN-LSTM,0.8,0.7166,0.7269,43.121
+cnn_lstm,CNN-LSTM,0.95,0.8948,0.9022,66.9579
+transformer,Transformer,0.8,0.7217,0.7127,42.8309
+transformer,Transformer,0.95,0.8986,0.8849,68.8919
+seq2seq_attn,Seq2Seq + Attention,0.8,0.7332,0.6868,41.258
+seq2seq_attn,Seq2Seq + Attention,0.95,0.9122,0.8908,69.2018
+ensemble,Ensemble (top-3),0.8,0.723,0.7181,36.7582
+ensemble,Ensemble (top-3),0.95,0.9006,0.9074,57.9689

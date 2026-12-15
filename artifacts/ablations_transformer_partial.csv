@@ -1,0 +1,2 @@
+study,variant,role,pm25_MAE,pm25_RMSE,pm25_24h_MAE,pm25_smog_MAE,nMAE_all,n_test,epochs,best_epoch,seconds,params,delta_vs_baseline
+regularisation,recipe v2 (current),baseline,15.3663,22.0477,11.8886,20.6181,0.3109,5692,30,29,6830,135232,0.0

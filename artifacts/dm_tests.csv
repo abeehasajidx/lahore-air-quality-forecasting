@@ -1,0 +1,37 @@
+Pollutant,Model A,Model B,DM,p_value,Verdict
+PM2.5,Ensemble (top-3),Persistence (24h mean),-3.94999,8e-05,A better
+PM2.5,Ensemble (top-3),Seasonal naive (yesterday),-3.94999,8e-05,A better
+PM2.5,Ensemble (top-3),Ridge regression,-5.13022,0.0,A better
+PM2.5,Ensemble (top-3),Gradient boosting,4.40755,1e-05,B better
+PM2.5,Ensemble (top-3),LSTM,-2.47874,0.01321,A better
+PM2.5,Ensemble (top-3),GRU,-2.04431,0.04097,A better
+PM2.5,Ensemble (top-3),CNN-LSTM,-4.30654,2e-05,A better
+PM2.5,Ensemble (top-3),Transformer,-4.41208,1e-05,A better
+PM2.5,Ensemble (top-3),Seq2Seq + Attention,-4.42214,1e-05,A better
+PM10,Ensemble (top-3),Persistence (24h mean),-3.51089,0.00045,A better
+PM10,Ensemble (top-3),Seasonal naive (yesterday),-3.51089,0.00045,A better
+PM10,Ensemble (top-3),Ridge regression,-3.12636,0.00178,A better
+PM10,Ensemble (top-3),Gradient boosting,1.64898,0.09921,no significant difference
+PM10,Ensemble (top-3),LSTM,-3.36448,0.00077,A better
+PM10,Ensemble (top-3),GRU,-1.65275,0.09844,no significant difference
+PM10,Ensemble (top-3),CNN-LSTM,-2.36675,0.01798,A better
+PM10,Ensemble (top-3),Transformer,-3.26706,0.00109,A better
+PM10,Ensemble (top-3),Seq2Seq + Attention,-4.26457,2e-05,A better
+O₃,Ensemble (top-3),Persistence (24h mean),-3.99634,7e-05,A better
+O₃,Ensemble (top-3),Seasonal naive (yesterday),-3.99634,7e-05,A better
+O₃,Ensemble (top-3),Ridge regression,-3.44674,0.00057,A better
+O₃,Ensemble (top-3),Gradient boosting,5.02232,0.0,B better
+O₃,Ensemble (top-3),LSTM,-6.93148,0.0,A better
+O₃,Ensemble (top-3),GRU,-5.51255,0.0,A better
+O₃,Ensemble (top-3),CNN-LSTM,-6.97586,0.0,A better
+O₃,Ensemble (top-3),Transformer,-5.20083,0.0,A better
+O₃,Ensemble (top-3),Seq2Seq + Attention,-8.46319,0.0,A better
+NO₂,Ensemble (top-3),Persistence (24h mean),-9.17802,0.0,A better
+NO₂,Ensemble (top-3),Seasonal naive (yesterday),-9.17802,0.0,A better
+NO₂,Ensemble (top-3),Ridge regression,-3.0972,0.00196,A better
+NO₂,Ensemble (top-3),Gradient boosting,1.52811,0.12654,no significant difference
+NO₂,Ensemble (top-3),LSTM,-3.26545,0.0011,A better
+NO₂,Ensemble (top-3),GRU,-2.41922,0.01558,A better
+NO₂,Ensemble (top-3),CNN-LSTM,-4.81753,0.0,A better
+NO₂,Ensemble (top-3),Transformer,-4.40294,1e-05,A better
+NO₂,Ensemble (top-3),Seq2Seq + Attention,-5.53476,0.0,A better

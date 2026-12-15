@@ -1,0 +1,13 @@
+study,variant,role,hourly_MAE,hourly_RMSE,24h_MAE,smog_MAE,n_test,epochs,seconds,params,delta_vs_baseline
+features,All inputs,baseline,15.5227,22.4851,11.7019,22.6473,5692,6,182,69633,0.0
+features,- calendar features,variant,14.8169,21.3358,11.0596,20.9855,5692,6,178,67713,-0.7058
+features,- past weather,variant,15.4869,22.3958,11.7367,22.5568,5692,6,156,66817,-0.0358
+features,- co-pollutants (CAMS),variant,15.8656,22.3748,11.7731,21.5105,5692,6,169,67841,0.3429
+features,- PM2.5 history,variant,15.9219,23.0514,12.191,22.7181,5692,7,223,69377,0.3992
+features,- future weather forecast,variant,17.1996,25.1662,12.8838,26.0574,5692,6,182,68929,1.6769
+lookback,72 hours,baseline,15.5227,22.4851,11.7019,22.6473,5692,6,158,69633,0.0
+lookback,24 hours,variant,15.4758,22.5765,11.7126,22.7404,5692,6,66,69633,-0.0469
+lookback,168 hours,variant,15.5233,22.781,11.8417,22.7962,5692,7,315,69633,0.0006
+lookback,48 hours,variant,15.588,22.5694,11.7615,22.9463,5692,6,119,69633,0.0653
+fires,Without fire features (to 2025-12-31),baseline,15.4094,20.6954,11.5851,18.223,4468,7,132,69633,0.0
+fires,With fire features (to 2025-12-31),variant,15.8719,21.4998,12.011,19.2272,4468,6,104,70913,0.4625

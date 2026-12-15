@@ -1,0 +1,24 @@
+{
+  "gru": {
+    "config": "u64-lr0.001-d0.2-n0.1-fd0-wd0.001-b256",
+    "val_nMAE": 0.27088,
+    "units": 64,
+    "lr": 0.001,
+    "dropout": 0.2,
+    "noise": 0.1,
+    "feature_dropout": 0.0,
+    "weight_decay": 0.001,
+    "batch": 256
+  },
+  "seq2seq_attn": {
+    "config": "u32-lr0.001-d0.4-n0.05-fd0.1-wd0.01-b256",
+    "val_nMAE": 0.27383,
+    "units": 32,
+    "lr": 0.001,
+    "dropout": 0.4,
+    "noise": 0.05,
+    "feature_dropout": 0.1,
+    "weight_decay": 0.01,
+    "batch": 256
+  }
+}

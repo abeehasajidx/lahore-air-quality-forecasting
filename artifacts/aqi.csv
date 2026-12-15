@@ -1,0 +1,11 @@
+key,Model,AQI_MAE,AQI_bias,category_accuracy,within_one_category,dominant_pollutant_accuracy
+gbm,Gradient boosting,16.9139,-5.2893,0.6471,0.9958,0.9286
+lstm,LSTM,17.7474,-3.0216,0.6303,0.9916,0.9286
+gru,GRU,18.3056,-6.6415,0.7017,0.9874,0.9034
+ensemble,Ensemble (top-3),18.4086,-8.45,0.6471,0.9958,0.916
+seq2seq_attn,Seq2Seq + Attention,19.8552,-5.8417,0.6134,0.9958,0.9328
+cnn_lstm,CNN-LSTM,20.1715,-11.0858,0.5966,0.9958,0.9202
+ridge,Ridge regression,20.2149,-9.4704,0.6513,0.9916,0.9118
+transformer,Transformer,20.7173,-13.7571,0.6261,0.9916,0.9076
+seasonal_naive,Seasonal naive (yesterday),23.0165,-0.0886,0.5882,0.9706,0.8908
+persistence,Persistence (24h mean),41.0786,-32.4559,0.3824,0.8487,0.2773

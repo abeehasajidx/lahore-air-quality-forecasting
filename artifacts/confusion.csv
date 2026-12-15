@@ -1,0 +1,7 @@
+Observed,Good,Moderate,Unhealthy for sensitive groups,Unhealthy,Very unhealthy,Hazardous
+Good,0,0,0,0,0,0
+Moderate,0,1,4,0,0,0
+Unhealthy for sensitive groups,0,0,18,16,0,0
+Unhealthy,0,0,7,120,0,0
+Very unhealthy,0,0,0,54,15,0
+Hazardous,0,0,0,1,2,0

@@ -60,10 +60,15 @@ pip install -r requirements.txt
 python -m pytest -q          # 16 tests, ~30 s
 python train.py              # downloads ~4 years of data (cached), trains 9 models, ~2 h on a laptop CPU
 python experiments.py        # ablation studies, ~2.5 h (optional; fills the "Ablation studies" page)
-python tune.py               # hyperparameter search + 3-seed repeats, ~7 h (optional)
+python tune.py               # hyperparameter search + 3-seed repeats, ~4.5 h (optional)
 streamlit run app.py         # dashboard
 python predict.py            # live forecast in the terminal
 ```
+
+**Trained models in this repository.** All results, figures and the five deep models are included,
+so the dashboard and `predict.py` work straight after cloning. The gradient-boosting model
+(`artifacts/models/gbm.joblib`, 51 MB) is too large to version. Until you run `python train.py`,
+the live forecast uses the other models; the benchmark and backtest pages are unaffected.
 
 `python train.py --quick` runs a 2-epoch smoke test on one year of data (~15 minutes).
 `python train.py --recipe v1` reproduces the original un-regularised training.

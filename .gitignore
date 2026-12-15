@@ -1,0 +1,15 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# downloaded data (re-fetched automatically on first run)
+data/raw/
+
+# large or regenerable outputs (python train.py recreates them)
+artifacts/models/gbm.joblib
+artifacts_v1/models/
+artifacts_v1/test_predictions.npz
+*.log
